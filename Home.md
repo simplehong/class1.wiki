@@ -206,6 +206,8 @@ ex)
 
 + 추천 알고리즘 기술 '셀던' 오픈소스로 공개 [링크](http://www.bloter.net/archives/216209)
 
+### Troubleshooting
+
 ##### Eclipse 톰캣 비정상 종료로 인한 포트충돌 해결방안
 
 + 증상
@@ -216,4 +218,4 @@ ex)
     0. 해당 프로세스의 PID 확인
 	`netstat -p tcp -ano`
     0. 8080, 8009 port 사용중인 pid kill
-	> windows `taskkill /f /pid [pid]`
+	> windows : `taskkill /f /pid [pid]`
