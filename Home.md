@@ -209,7 +209,9 @@ ex)
 ##### Eclipse 톰캣 비정상 종료로 인한 포트충돌 해결방안
 
 + 증상
+
 ![Eclipse 충돌](http://cfile23.uf.tistory.com/image/112744484F0C44551CC0CE)
+
 + 해결방안
     0. 해당 프로세스의 PID 확인
 	`netstat -p tcp -ano`
