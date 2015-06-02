@@ -216,6 +216,9 @@ ex)
 
 + 해결방안
     0. 해당 프로세스의 PID 확인
+
 	`netstat -p tcp -ano`
+
     0. 8080, 8009 port 사용중인 pid kill
+
 	> windows : `taskkill /f /pid [pid]`
